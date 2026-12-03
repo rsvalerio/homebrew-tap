@@ -1,25 +1,25 @@
 class Ops < Formula
   desc "Batteries-included task runner for any stack"
   homepage "https://github.com/rsvalerio/ops"
-  version "0.98.1"
+  version "0.98.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rsvalerio/ops/releases/download/v0.98.1/ops-aarch64-apple-darwin.tar.gz"
-      sha256 "c356978dabf1ef8dc0d42885c3bba441cb6cdc7438acfdfac5b6b7ea6150847c"
+      url "https://github.com/rsvalerio/ops/releases/download/v0.98.2/ops-aarch64-apple-darwin.tar.gz"
+      sha256 "94849e2de25d854b55aa991483c430d5381c45024cd9378d3fa6e86c189d1593"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rsvalerio/ops/releases/download/v0.98.1/ops-x86_64-apple-darwin.tar.gz"
-      sha256 "e071dd65bbcff528be9e62deada036763ab80eb8a5265929b8172b96199e6167"
+      url "https://github.com/rsvalerio/ops/releases/download/v0.98.2/ops-x86_64-apple-darwin.tar.gz"
+      sha256 "f7d7febfd3cd751050a9a2f1ce141e1dfa94b316ec7b1344108d33ea57b3e6ab"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rsvalerio/ops/releases/download/v0.98.1/ops-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "34af8f2eac208eaf3ece163356a2922c3b8b4c5b2e5db5b70cc56dacfdd0b8bf"
+      url "https://github.com/rsvalerio/ops/releases/download/v0.98.2/ops-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eeea010446c5f89dec9928783070b8172d8157a1d4b88185b3b52370efa1a818"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rsvalerio/ops/releases/download/v0.98.1/ops-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "04b89c205f5f79cf476fc36b79b88a439d326ac5cf0c06aca73bee6109f3dd19"
+      url "https://github.com/rsvalerio/ops/releases/download/v0.98.2/ops-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "45837af84f0836a67de88a86c4b552bd9f14cebc272f015c9c29bbe6e54b5d4d"
     end
   end
   license "Apache-2.0"
